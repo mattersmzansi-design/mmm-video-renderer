@@ -84,9 +84,67 @@ def speak_kokoro(text: str, voice: str, speed: float, lang: str, dst: Path):
     samples, sr = kokoro().create(text, voice=voice, speed=speed, lang=lang)
     sf.write(str(dst), samples, sr)
 
+# ---------- Gemini TTS (Google AI Studio key in GEMINI_API_KEY) ----------
+GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+DEFAULT_STYLE = ("Calm, confident, authoritative documentary narrator. Measured pace, clear diction, "
+                 "warm but formal, like a trusted finance presenter.")
+
+def speak_gemini(text: str, cfg: dict, dst: Path):
+    """Writes a 24 kHz mono WAV. Tries the Gemini 3.8 schema (style in speech_metadata, never spoken),
+    then the older prebuiltVoiceConfig schema without style if the first is rejected."""
+    import base64, json as _json, os, urllib.request, urllib.error, wave
+    key = os.environ.get("GEMINI_API_KEY", "")
+    if not key:
+        raise RuntimeError("GEMINI_API_KEY not set")
+    model = cfg.get("model", "gemini-3.8-flash-tts")
+    voice = cfg.get("name", "Charon")
+    style = cfg.get("style", DEFAULT_STYLE)
+    bodies = [
+        {"contents": [{"role": "user", "parts": [{"text": text, "speech_metadata": {"style": style}}]}],
+         "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"voice": voice}}}},
+        {"contents": [{"role": "user", "parts": [{"text": text}]}],
+         "generationConfig": {"responseModalities": ["AUDIO"],
+                              "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}},
+    ]
+    last = None
+    for attempt, body in enumerate(bodies):
+        for tries in range(4):
+            req = urllib.request.Request(GEMINI_URL.format(model=model), data=_json.dumps(body).encode(),
+                                         headers={"x-goog-api-key": key, "Content-Type": "application/json"})
+            try:
+                with urllib.request.urlopen(req, timeout=180) as r:
+                    data = _json.loads(r.read())
+                part = data["candidates"][0]["content"]["parts"][0]["inlineData"]
+                raw = base64.b64decode(part["data"])
+                mime = part.get("mimeType", "").lower()
+                if raw[:4] == b"RIFF":
+                    dst.write_bytes(raw)
+                else:  # headerless 16-bit PCM
+                    rate = 24000
+                    if "rate=" in mime:
+                        try: rate = int(mime.split("rate=")[1].split(";")[0])
+                        except ValueError: pass
+                    with wave.open(str(dst), "wb") as w:
+                        w.setnchannels(1); w.setsampwidth(2); w.setframerate(rate); w.writeframes(raw)
+                if attempt:
+                    print("  gemini: used fallback schema (no style field)")
+                return
+            except urllib.error.HTTPError as e:
+                last = f"HTTP {e.code}: {e.read()[:300]!r}"
+                if e.code in (429, 500, 503):
+                    import time; time.sleep(8 * (tries + 1)); continue
+                break
+            except (KeyError, IndexError) as e:
+                last = f"unexpected response: {e}"
+                break
+    raise RuntimeError("gemini TTS failed: " + str(last))
+
 def speak_any(text: str, cfg: dict, dst_base: Path) -> Path:
     """cfg: {"engine": "kokoro"|"edge", "name", "speed"/"rate", "lang", "pitch"}. Returns the audio file written."""
-    if cfg.get("engine") == "kokoro":
+    if cfg.get("engine") == "gemini":
+        out = dst_base.with_suffix(".g.wav")
+        speak_gemini(text, cfg, out)
+    elif cfg.get("engine") == "kokoro":
         out = dst_base.with_suffix(".k.wav")
         speak_kokoro(text, cfg.get("name", "bf_emma"), float(cfg.get("speed", 1.0)),
                      cfg.get("lang", "en-gb"), out)
@@ -102,6 +160,7 @@ def speak_any(text: str, cfg: dict, dst_base: Path) -> Path:
 BACKUPS = {
     "kokoro": {"engine": "edge", "name": "en-US-BrianMultilingualNeural", "rate": "+4%"},
     "edge": {"engine": "kokoro", "name": "bf_emma", "speed": 1.05, "lang": "en-gb"},
+    "gemini": {"engine": "kokoro", "name": "bf_emma", "speed": 1.0, "lang": "en-gb"},
 }
 
 
