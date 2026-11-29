@@ -1,4 +1,4 @@
-{"voice": {"engine": "gemini", "name": "Charon",
+{"voice": {"engine": "gemini", "model": "gemini-3.8-flash-lite-tts", "name": "Charon",
   "style": "Friendly, clear, confident tutorial narrator. Natural conversational pace, warm and easy to follow, like a helpful teacher."},
  "lines": [
   [0.0, "Here's how to turn any YouTube video into a step-by-step PDF guide. First, on the YouTube video, click Share, and copy the link."],
