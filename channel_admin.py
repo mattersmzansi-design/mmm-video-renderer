@@ -4,6 +4,7 @@ Small channel admin jobs, run from the "Channel admin" GitHub workflow.
 
     python channel_admin.py list                     # print every upload: id, privacy, title
     python channel_admin.py retitle titles.json      # {"VIDEO_ID": "New title", ...}
+    python channel_admin.py info VIDEO_ID[,ID2]      # print title, tags and description
 
 Retitling keeps each video's description, tags and category; only the title changes.
 """
@@ -57,8 +58,17 @@ def main():
                 body["snippet"]["defaultLanguage"] = sn["defaultLanguage"]
             api.videos().update(part="snippet", body=body).execute()
             print(f"OK {vid}\n   was: {old}\n   now: {title}")
+    elif cmd == "info":
+        for vid in sys.argv[2].split(","):
+            r = api.videos().list(part="snippet,status,contentDetails", id=vid.strip()).execute()["items"]
+            if not r:
+                print(f"{vid}: not found on this channel"); continue
+            v = r[0]; sn = v["snippet"]
+            print(f"ID {v['id']} | {v['status']['privacyStatus']} | {v['contentDetails']['duration']}")
+            print("TITLE", sn["title"]); print("TAGS", ", ".join(sn.get("tags", [])))
+            print("DESCRIPTION-----"); print(sn.get("description", "")); print("-----END")
     else:
-        sys.exit("usage: channel_admin.py list | retitle titles.json")
+        sys.exit("usage: channel_admin.py list | retitle titles.json | info VIDEO_ID")
 
 
 if __name__ == "__main__":
