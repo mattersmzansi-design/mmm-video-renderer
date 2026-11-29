@@ -1,0 +1,20 @@
+{"voice": {"engine": "gemini", "name": "Charon",
+  "style": "Friendly, clear, confident tutorial narrator. Natural conversational pace, warm and easy to follow, like a helpful teacher."},
+ "lines": [
+  [0.0, "Here's how to turn any YouTube video into a step-by-step PDF guide. First, on the YouTube video, click Share, and copy the link."],
+  [11.0, "Now open a new tab in your browser."],
+  [25.0, "Go to Gemini Notebook, at notebook dot google dot com."],
+  [34.5, "Create a new notebook, and wait a few seconds for it to load. You'll see an empty notebook, ready for sources."],
+  [54.0, "Next, we add the YouTube video as a source."],
+  [60.5, "Copy the video link again."],
+  [64.5, "Paste it, and press Enter."],
+  [68.0, "Gemini reads the video and writes a summary."],
+  [74.0, "Now, in the chat box, type your request. Ask it to use the source provided, create a PDF, and list all the steps the video talks about."],
+  [99.5, "Then add more detail. For each step, ask for a short explanatory note, and what to avoid. The clearer your request, the better the PDF you get back."],
+  [136.0, "Press send, and Gemini starts working."],
+  [145.5, "It works through the video step by step and builds the document. This can take a little while."],
+  [164.0, "The PDF appears in the Studio panel. Click it to open."],
+  [170.5, "Gemini's answer splits it into three parts: reach, conversion and scale, with notes for every step."],
+  [185.5, "Open the PDF again to view it. It loads in a new tab, ready to read."],
+  [201.0, "And that's it. A seven-page PDF with every step, notes, and what to avoid. Save this video, and try it on the next tutorial you watch."]
+ ]}
