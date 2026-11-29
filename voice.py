@@ -108,7 +108,7 @@ def speak_gemini(text: str, cfg: dict, dst: Path):
     ]
     last = None
     for attempt, body in enumerate(bodies):
-        for tries in range(4):
+        for tries in range(6):
             req = urllib.request.Request(GEMINI_URL.format(model=model), data=_json.dumps(body).encode(),
                                          headers={"x-goog-api-key": key, "Content-Type": "application/json"})
             try:
@@ -130,9 +130,14 @@ def speak_gemini(text: str, cfg: dict, dst: Path):
                     print("  gemini: used fallback schema (no style field)")
                 return
             except urllib.error.HTTPError as e:
-                last = f"HTTP {e.code}: {e.read()[:300]!r}"
+                body_txt = e.read().decode("utf-8", "replace")
+                last = f"HTTP {e.code}: {body_txt[:1500]}"
                 if e.code in (429, 500, 503):
-                    import time; time.sleep(8 * (tries + 1)); continue
+                    import re, time
+                    m = re.search(r'"retryDelay":\s*"(\d+)', body_txt)
+                    if e.code == 429 and "PerDay" in body_txt:
+                        break  # daily quota: waiting won't help
+                    time.sleep(min(70, int(m.group(1)) + 2) if m else 15 * (tries + 1)); continue
                 break
             except (KeyError, IndexError) as e:
                 last = f"unexpected response: {e}"
