@@ -1,0 +1,24 @@
+name: Artifact to repo
+on:
+  workflow_dispatch:
+    inputs:
+      run_id: {description: "render run id", required: true}
+      dir: {description: "target folder", required: true}
+permissions:
+  contents: write
+  actions: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p tmp_art "${{ inputs.dir }}"
+          gh run download "${{ inputs.run_id }}" -R "${{ github.repository }}" -D tmp_art
+          find tmp_art -name "*.mp4" -exec cp {} "${{ inputs.dir }}/" \;
+          ls -la "${{ inputs.dir }}"
+      - run: |
+          git config user.name "artifact bot"; git config user.email "noreply@github.com"
+          git add "${{ inputs.dir }}" && git commit -m "rendered video [skip ci]" && git pull --rebase && git push || echo "nothing to commit"
