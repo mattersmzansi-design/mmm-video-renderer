@@ -18,6 +18,15 @@ jobs:
           mkdir -p tmp_art "${{ inputs.dir }}"
           gh run download "${{ inputs.run_id }}" -R "${{ github.repository }}" -D tmp_art
           find tmp_art -name "*.mp4" -exec cp {} "${{ inputs.dir }}/" \;
+          # GitHub refuses files over 100 MB: shrink big renders (sharp enough for review on a phone)
+          for f in "${{ inputs.dir }}"/*.mp4; do
+            if [ $(stat -c%s "$f") -gt 95000000 ]; then
+              sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+              d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
+              kbps=$(python3 -c "print(int(80*8*1000/float('$d'))-160)")
+              ffmpeg -v error -y -i "$f" -c:v libx264 -preset fast -b:v ${kbps}k -maxrate ${kbps}k -bufsize $((kbps*2))k -c:a aac -b:a 128k -movflags +faststart "${f%.mp4}-review.mp4" && rm "$f"
+            fi
+          done
           ls -la "${{ inputs.dir }}"
       - run: |
           git config user.name "artifact bot"; git config user.email "noreply@github.com"
