@@ -28,9 +28,9 @@
       },
       "eyebrow": "Top 10 most valuable companies",
       "headline": "How much do the founders still own?",
-      "body": "We checked the official filings.",
-      "voiceover": "The world's most valuable companies are worth trillions of dollars. But how much do their founders still own? We checked the official filings. Here's the top ten, and what each founder holds today.",
-      "duration": 14500
+      "body": "Counted down by company value · as of 2 Dec 2026",
+      "voiceover": "The world's most valuable companies are worth trillions of dollars. But how much do their founders still own? We counted down the top ten by company value, and checked what each founder holds today.",
+      "duration": 14900
     },
     {
       "type": "broll",
@@ -52,9 +52,9 @@
       },
       "eyebrow": "How this video was built · 2 of 2",
       "headline": "Stakes from official filings",
-      "body": "Latest proxy statements, ownership filings and exchange disclosures. Two numbers where shares carry extra votes. 'Estimate' when there's no recent filing. Research assisted by AI, checked against the filings.",
-      "voiceover": "Each stake comes from the company's latest official filing, such as a US proxy statement or a stock-exchange disclosure. Where some shares carry extra votes, we show two numbers: the share of the company, and the share of the votes. If there's no recent filing, we label the figure an estimate. The research was assisted by AI, and checked against the filings.",
-      "duration": 26100
+      "body": "Official filings where available. Otherwise a named source, labelled 'est.' Shareholders vote on who runs a company; some founder shares carry extra votes, so we show owned and votes. Research assisted by AI (Claude, by Anthropic), checked against the filings.",
+      "voiceover": "Stakes come from the companies' own yearly reports to shareholders where available. If there's no recent report, we use a named source and label the figure an estimate. Shareholders vote on who runs a company, and some founders hold special shares with extra votes. So where it matters, we show two numbers: how much they own, and how much of the vote they control. The research was assisted by AI, and checked against the filings.",
+      "duration": 31300
     },
     {
       "type": "broll",
@@ -63,21 +63,15 @@
         "file": "own-network.mp4",
         "fit": "cover"
       },
-      "eyebrow": "#10 · Meta · Mark Zuckerberg",
-      "headline": "13% of the shares, 61% of the votes",
+      "eyebrow": "#10 most valuable · Meta · Mark Zuckerberg",
+      "headline": "13% owned · 61% of the votes",
       "stat": {
-        "value": "~13%",
-        "label": "of Meta's shares · 60.6% of the votes",
-        "count": {
-          "from": 0,
-          "to": 13,
-          "prefix": "~",
-          "suffix": "%"
-        }
+        "value": "~13% → 61%",
+        "label": "owned (calculated from filing) → share of the votes (60.6%)"
       },
       "receipt": "Meta information statement (DEF 14C), shares as of 1 Oct 2026",
-      "voiceover": "Number ten: Meta. Mark Zuckerberg owns about thirteen percent of the shares. But his super-voting class B shares give him about sixty-one percent of the votes. No one can outvote him.",
-      "duration": 13700
+      "voiceover": "Number ten: Meta. Mark Zuckerberg owns about thirteen percent of the shares. But his special class B shares carry ten votes each, giving him about sixty-one percent of the votes. No one can outvote him.",
+      "duration": 15300
     },
     {
       "type": "broll",
@@ -86,7 +80,7 @@
         "file": "own-ev.mp4",
         "fit": "cover"
       },
-      "eyebrow": "#9 · Tesla · Elon Musk",
+      "eyebrow": "#9 most valuable · Tesla · Elon Musk",
       "headline": "About one fifth of Tesla",
       "stat": {
         "value": "19.8%",
@@ -99,8 +93,8 @@
         }
       },
       "receipt": "Tesla 2026 proxy statement, as of 30 Sep 2026",
-      "voiceover": "Number nine: Tesla. Elon Musk didn't start Tesla, but a two thousand and nine settlement lets him be called a co-founder. He holds about twenty percent, including restricted shares.",
-      "duration": 12900
+      "voiceover": "Number nine: Tesla. Tesla was started by Martin Eberhard and Marc Tarpenning, but a two thousand and nine settlement lets Elon Musk be called a co-founder. He holds about twenty percent, including restricted shares. Tesla has no extra-vote shares.",
+      "duration": 16900
     },
     {
       "type": "broll",
@@ -109,15 +103,15 @@
         "file": "ipo-08-pumpjacks.mp4",
         "fit": "cover"
       },
-      "eyebrow": "#8 · Saudi Aramco",
+      "eyebrow": "#8 most valuable · Saudi Aramco",
       "headline": "No founder. The state owns it",
       "stat": {
         "value": "90%+",
         "label": "owned by the Saudi state, directly and via its investment fund"
       },
       "receipt": "Aramco disclosures to the Saudi Exchange (Tadawul), 2026",
-      "voiceover": "Number eight: Saudi Aramco. There's no founder holding shares here. The Saudi state, directly and through its investment fund, owns more than ninety percent.",
-      "duration": 10900
+      "voiceover": "Number eight: Saudi Aramco. It's on the list for its value, but there's no founder holding shares here. The Saudi state, directly and through its investment fund, owns more than ninety percent.",
+      "duration": 14100
     },
     {
       "type": "broll",
@@ -126,21 +120,15 @@
         "file": "ipo-10-rocket.mp4",
         "fit": "cover"
       },
-      "eyebrow": "#7 · SpaceX · Elon Musk",
-      "headline": "48% of the shares, 82% of the votes",
+      "eyebrow": "#7 most valuable · SpaceX · Elon Musk",
+      "headline": "48% owned · 82% of the votes",
       "stat": {
-        "value": "48.4%",
-        "label": "of SpaceX's shares · 82.4% of the votes",
-        "count": {
-          "from": 0,
-          "to": 48.4,
-          "decimals": 1,
-          "suffix": "%"
-        }
+        "value": "48% → 82%",
+        "label": "owned (48.4%) → share of the votes (82.4%)"
       },
       "receipt": "Schedule 13G, as of 30 Jun 2026; IPO prospectus, June 2026",
-      "voiceover": "Number seven: SpaceX, public since June. Elon Musk owns about forty-eight percent of the shares, and controls about eighty-two percent of the votes.",
-      "duration": 10500
+      "voiceover": "Number seven: SpaceX, listed on the stock exchange since June. Elon Musk owns about forty-eight percent of the shares, and controls about eighty-two percent of the votes.",
+      "duration": 12100
     },
     {
       "type": "broll",
@@ -149,15 +137,15 @@
         "file": "ipo-09-wafer.mp4",
         "fit": "cover"
       },
-      "eyebrow": "#6 · TSMC · Morris Chang",
-      "headline": "About half a percent",
+      "eyebrow": "#6 most valuable · TSMC · Morris Chang",
+      "headline": "About half a percent (est.)",
       "stat": {
-        "value": "~0.5%",
+        "value": "~0.5% est.",
         "label": "estimate · last reported 2018 · Taiwan's state fund holds 6.4%"
       },
       "receipt": "Taiwan Stock Exchange filing (June 2018); TSMC Form 20-F",
-      "voiceover": "Number six: TSMC. Founder Morris Chang last reported about half a percent, back in twenty eighteen. The biggest single shareholder is the Taiwanese government's development fund, at about six point four percent.",
-      "duration": 14100
+      "voiceover": "Number six: TSMC. Founder Morris Chang last reported about half a percent, back in twenty eighteen, so treat that as an estimate. The biggest single shareholder is the Taiwanese government's development fund, at about six point four percent.",
+      "duration": 16500
     },
     {
       "type": "broll",
@@ -166,11 +154,11 @@
         "file": "ipo-07-parcels.mp4",
         "fit": "cover"
       },
-      "eyebrow": "#5 · Amazon · Jeff Bezos",
-      "headline": "Still the largest individual owner",
+      "eyebrow": "#5 most valuable · Amazon · Jeff Bezos",
+      "headline": "8.8% in February, about 8% now",
       "stat": {
         "value": "8.8%",
-        "label": "Feb 2026 · has sold some shares since",
+        "label": "Feb 2026 · ~8% after later sales (Form 4)",
         "count": {
           "from": 0,
           "to": 8.8,
@@ -179,8 +167,8 @@
         }
       },
       "receipt": "Amazon 2026 proxy statement, as of 24 Feb 2026; later Form 4 filings",
-      "voiceover": "Number five: Amazon. Jeff Bezos owned eight point eight percent in February, and has sold some shares since. He's still the largest individual shareholder.",
-      "duration": 10900
+      "voiceover": "Number five: Amazon. Jeff Bezos owned eight point eight percent in February. After selling some shares since, it's about eight percent.",
+      "duration": 9700
     },
     {
       "type": "broll",
@@ -189,10 +177,10 @@
         "file": "ipo-11-data-centre.mp4",
         "fit": "cover"
       },
-      "eyebrow": "#4 · Microsoft · Bill Gates & Paul Allen",
-      "headline": "Under 1%",
+      "eyebrow": "#4 most valuable · Microsoft · Gates & Allen",
+      "headline": "Under 1% (est.)",
       "stat": {
-        "value": "<1%",
+        "value": "<1% est.",
         "label": "estimate · last disclosed 1.34% in 2019"
       },
       "receipt": "Microsoft 2019 proxy statement; current figure is an estimate",
@@ -206,15 +194,15 @@
         "file": "africa-01-earth.mp4",
         "fit": "cover"
       },
-      "eyebrow": "#3 · Alphabet · Larry Page & Sergey Brin",
-      "headline": "About 12% of shares, 53% of votes",
+      "eyebrow": "#3 most valuable · Alphabet · Page & Brin",
+      "headline": "About 12% owned · 53% of the votes",
       "stat": {
-        "value": "~6% + 5.8%",
-        "label": "Page (estimate) + Brin · 52.7% of the votes together"
+        "value": "~12% → 53%",
+        "label": "Page ~6% (est.) · Brin 5.8% (calc.) → 52.7% of the votes together"
       },
       "receipt": "Alphabet 2026 proxy & prospectus (6 Apr 2026); Q3 2026 10-Q share count",
-      "voiceover": "Number three: Alphabet, the parent of Google. Larry Page owns about six percent, and Sergey Brin about five point eight. Together they control about fifty-three percent of the votes.",
-      "duration": 12900
+      "voiceover": "Number three: Alphabet, the parent of Google. Larry Page owns an estimated six percent, and Sergey Brin about five point eight. Together they control about fifty-three percent of the votes.",
+      "duration": 13300
     },
     {
       "type": "broll",
@@ -223,11 +211,11 @@
         "file": "own-circuit.mp4",
         "fit": "cover"
       },
-      "eyebrow": "#2 · Nvidia · Jensen Huang",
+      "eyebrow": "#2 most valuable · Nvidia · Jensen Huang",
       "headline": "Under 4% of a giant",
       "stat": {
         "value": "3.58%",
-        "label": "Jensen Huang · co-founder Curtis Priem sold out by 2006",
+        "label": "incl. his foundation's shares · co-founder Curtis Priem sold out by 2006",
         "count": {
           "from": 0,
           "to": 3.58,
@@ -236,8 +224,8 @@
         }
       },
       "receipt": "Nvidia 2026 proxy statement, as of 23 Mar 2026",
-      "voiceover": "Number two: Nvidia. Jensen Huang owns about three point six percent. Co-founder Curtis Priem had sold all of his shares by two thousand and six.",
-      "duration": 11300
+      "voiceover": "Number two: Nvidia. Jensen Huang holds about three point six percent, including his foundation's shares. Co-founder Curtis Priem had sold all of his shares by two thousand and six.",
+      "duration": 12900
     },
     {
       "type": "broll",
@@ -246,7 +234,7 @@
         "file": "own-garage.mp4",
         "fit": "cover"
       },
-      "eyebrow": "#1 · Apple · Jobs, Wozniak & Wayne",
+      "eyebrow": "#1 most valuable · Apple · Jobs, Wozniak & Wayne",
       "headline": "The founders own almost nothing",
       "stat": {
         "value": "~0%",
@@ -290,8 +278,8 @@
           "~0%"
         ]
       },
-      "voiceover": "Put them side by side, and a pattern appears. Three founders control their companies with a minority of the shares, thanks to super-voting stock.",
-      "duration": 10900
+      "voiceover": "Put them side by side, and a pattern appears. At three of these companies, Meta, Alphabet and SpaceX, the founders control the vote with a minority of the shares, thanks to extra-vote stock.",
+      "duration": 14500
     },
     {
       "type": "broll",
@@ -302,7 +290,7 @@
       "eyebrow": "The lesson",
       "headline": "Owning is not the same as controlling",
       "body": "Education, not financial advice.",
-      "voiceover": "The lesson: owning and controlling are not the same thing. Apple's founders own almost nothing. Jensen Huang leads Nvidia with under four percent. And Zuckerberg, Page and Brin, and Musk keep control with a minority of the shares. Education, not financial advice.",
+      "voiceover": "The lesson: owning and controlling are not the same thing. Apple's founders own almost nothing. Jensen Huang leads Nvidia with under four percent. And at Meta, Alphabet and SpaceX, founders keep control with a minority of the shares. Education, not financial advice.",
       "duration": 18100
     }
   ],
@@ -321,7 +309,7 @@
     "frame": 13
   },
   "youtube": {
-    "title": "How Much Do Founders Still Own? The 10 Most Valuable Companies (2026)",
+    "title": "How Much Do Founders Still Own? The 10 Most Valuable Companies (Dec 2026)",
     "privacy": "private",
     "synthetic_media": true,
     "category_id": "27",
@@ -336,6 +324,6 @@
       "super voting shares",
       "Mzansi Money Matters"
     ],
-    "description": "The world's 10 most valuable companies, and how much of each one its founders still own, from the official filings. Plus the twist: owning is not the same as controlling.\n\nHow this video was built: one ranking snapshot (CompaniesMarketCap, 2 Dec 2026); founders = people officially named as founders; stakes from each company's latest official filing; where shares carry extra votes, both the share of the company and the share of the votes are shown; figures without a recent filing are labelled estimates. Research assisted by AI (Claude, made by Anthropic) and checked against the filings.\n\nSources\n- Ranking: CompaniesMarketCap snapshot, 2 December 2026 (places 6–12 change daily).\n- Meta: information statement (DEF 14C), shares as of 1 Oct 2026 – Zuckerberg 99.8% of Class B, 60.6% of total voting power; ~13% of all shares (calculated).\n- Tesla: 2026 proxy statement, as of 30 Sep 2026 – Elon Musk 19.8% (incl. restricted shares; excludes 2025 CEO Performance Award).\n- Saudi Aramco: Aramco disclosures to the Saudi Exchange – Saudi state (government + Public Investment Fund) owns more than 90%.\n- SpaceX: Schedule 13G (as of 30 Jun 2026) – Musk 48.4%; IPO prospectus (June 2026) – 82.4% of voting power.\n- TSMC: Taiwan Stock Exchange filing, June 2018 – Morris Chang ~0.5% (last reported; estimate); TSMC Form 20-F – National Development Fund 6.38%.\n- Amazon: 2026 proxy statement, as of 24 Feb 2026 – Jeff Bezos 8.8%; later Form 4 sales.\n- Microsoft: 2019 proxy statement – Bill Gates 1.34% (last disclosure); current under 1% is an estimate.\n- Alphabet: 2026 proxy and prospectus (6 Apr 2026) – Page and Brin 52.7% of voting power; Brin 5.84% of all shares (Q3 2026 10-Q share count); Page ~6% (estimate).\n- Nvidia: 2026 proxy statement, as of 23 Mar 2026 – Jensen Huang 3.58%.\n- Apple: 2026 proxy statement – no founder among beneficial owners.\n\n#Founders #Stocks #MzansiMoneyMatters\n\nEducation, not financial advice. Narration is AI-generated (Google Gemini). Video clips generated with TAAFT and Google Flow (Veo)."
+    "description": "The world's 10 most valuable companies, and how much of each one its founders still own, from the official filings. Plus the twist: owning is not the same as controlling.\n\nHow this video was built: one ranking snapshot (CompaniesMarketCap, 2 Dec 2026); founders = people officially named as founders; stakes from each company's latest official filing; where shares carry extra votes, both the share of the company and the share of the votes are shown; figures without a recent filing are labelled estimates. Research assisted by AI (Claude, made by Anthropic) and checked against the filings. Disclosure: Anthropic appears in the top 10 on some other lists; it is not in the snapshot used here.\n\nSources\n- Ranking: CompaniesMarketCap snapshot, 2 December 2026 (places 6–12 change daily).\n- Meta: information statement (DEF 14C), shares as of 1 Oct 2026 – Zuckerberg 99.8% of Class B, 60.6% of total voting power; ~13% of all shares (calculated).\n- Tesla: 2026 proxy statement, as of 30 Sep 2026 – Elon Musk 19.8% (incl. restricted shares; excludes 2025 CEO Performance Award).\n- Saudi Aramco: Aramco disclosures to the Saudi Exchange – Saudi state (government + Public Investment Fund) owns more than 90%.\n- SpaceX: Schedule 13G (as of 30 Jun 2026) – Musk 48.4%; IPO prospectus (June 2026) – 82.4% of voting power.\n- TSMC: Taiwan Stock Exchange filing, June 2018 – Morris Chang ~0.5% (last reported; estimate); TSMC Form 20-F – National Development Fund 6.38%.\n- Amazon: 2026 proxy statement, as of 24 Feb 2026 – Jeff Bezos 8.8%; later Form 4 sales.\n- Microsoft: 2019 proxy statement – Bill Gates 1.34% (last disclosure); current under 1% is an estimate.\n- Alphabet: 2026 proxy and prospectus (6 Apr 2026) – Page and Brin 52.7% of voting power; Brin 5.84% of all shares (Q3 2026 10-Q share count); Page ~6% (estimate).\n- Nvidia: 2026 proxy statement, as of 23 Mar 2026 – Jensen Huang 3.58%.\n- Apple: 2026 proxy statement – no founder among beneficial owners.\n\n#Founders #Stocks #MzansiMoneyMatters\n\nEducation, not financial advice. Narration is AI-generated (Google Gemini). Video clips generated with TAAFT and Google Flow (Veo)."
   }
 }

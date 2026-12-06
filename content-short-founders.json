@@ -33,7 +33,7 @@
       },
       "eyebrow": "#1 most valuable company",
       "headline": "Apple's founders own ~0%",
-      "receipt": "Apple 2026 proxy statement",
+      "receipt": "Apple 2026 proxy statement · Dec 2026",
       "voiceover": "Apple is the most valuable company on Earth, and its founders own almost none of it.",
       "duration": 7700
     },
@@ -79,10 +79,10 @@
       "headline": "3.6% of the world's #2 company",
       "stat": {
         "value": "3.58%",
-        "label": "Jensen Huang's stake"
+        "label": "incl. his foundation's shares"
       },
       "receipt": "Nvidia 2026 proxy statement",
-      "voiceover": "And Jensen Huang leads Nvidia with just three point six percent.",
+      "voiceover": "And Jensen Huang leads Nvidia holding about three point six percent.",
       "duration": 5700
     },
     {
