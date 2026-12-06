@@ -51,7 +51,7 @@
         "fit": "cover"
       },
       "eyebrow": "How this video was built · 2 of 2",
-      "headline": "Stakes from official filings",
+      "headline": "Where the numbers come from",
       "body": "Official filings where available. Otherwise a named source, labelled 'est.' Shareholders vote on who runs a company; some founder shares carry extra votes, so we show owned and votes. Research assisted by AI (Claude, by Anthropic), checked against the filings.",
       "voiceover": "Stakes come from the companies' own yearly reports to shareholders where available. If there's no recent report, we use a named source and label the figure an estimate. Shareholders vote on who runs a company, and some founders hold special shares with extra votes. So where it matters, we show two numbers: how much they own, and how much of the vote they control. The research was assisted by AI, and checked against the filings.",
       "duration": 31300
@@ -247,17 +247,17 @@
     {
       "type": "chart",
       "eyebrow": "Owning vs controlling",
-      "headline": "Share of the company vs share of the votes",
+      "headline": "Founders' share owned → share of the votes",
       "chart": {
         "kind": "bar",
         "labels": [
-          "SpaceX · Musk",
-          "Meta · Zuckerberg",
-          "Alphabet · Page+Brin",
-          "Tesla · Musk",
-          "Amazon · Bezos",
-          "Nvidia · Huang",
-          "Apple · founders"
+          "SpaceX",
+          "Meta",
+          "Alphabet",
+          "Tesla",
+          "Amazon",
+          "Nvidia",
+          "Apple"
         ],
         "values": [
           48.4,
@@ -269,9 +269,9 @@
           0
         ],
         "display": [
-          "48% · 82% votes",
-          "13% · 61% votes",
-          "~12% · 53% votes",
+          "48%→82%",
+          "13%→61%",
+          "12%→53%",
           "20%",
           "8.8%",
           "3.6%",
@@ -294,7 +294,7 @@
       "duration": 18100
     }
   ],
-  "disclaimer": "Education, not financial advice. Stakes from official filings; 'estimate' where no recent filing.",
+  "disclaimer": "Education, not financial advice. Official filings where available; 'est.' marks estimates.",
   "endcard": {
     "title": "Owning is not <em>controlling</em>",
     "subtitle": "All sources in the description",
