@@ -1,0 +1,122 @@
+{
+  "template": "template-countdown.html",
+  "brand": {
+    "name": "Mzansi Money Matters",
+    "logo": "logo.jpg"
+  },
+  "voice": {
+    "engine": "gemini",
+    "name": "Charon",
+    "lead_pad": 300,
+    "tail_pad": 450,
+    "no_backup": true,
+    "style": "Calm, confident, authoritative documentary narrator. Measured pace, clear diction, like a trusted finance presenter.",
+    "model": "gemini-3.8-flash-lite-tts"
+  },
+  "timing": {
+    "lead_in": 500
+  },
+  "countdown": {
+    "from": 5
+  },
+  "slug": "short-founders-stakes",
+  "size": [
+    1080,
+    1920
+  ],
+  "scenes": [
+    {
+      "type": "broll",
+      "broll": {
+        "file": "own-garage.mp4",
+        "fit": "pad"
+      },
+      "eyebrow": "#1 most valuable company",
+      "headline": "Apple's founders own ~0%",
+      "receipt": "Apple 2026 proxy statement",
+      "voiceover": "Apple is the most valuable company on Earth, and its founders own almost none of it.",
+      "duration": 7700
+    },
+    {
+      "type": "broll",
+      "broll": {
+        "file": "own-network.mp4",
+        "fit": "pad"
+      },
+      "eyebrow": "Meta · Zuckerberg",
+      "headline": "13% of shares → 61% of votes",
+      "stat": {
+        "value": "61%",
+        "label": "of the votes, from about 13% of the shares"
+      },
+      "receipt": "Meta DEF 14C, Oct 2026",
+      "voiceover": "Mark Zuckerberg owns about thirteen percent of Meta, but controls sixty-one percent of the votes.",
+      "duration": 7300
+    },
+    {
+      "type": "broll",
+      "broll": {
+        "file": "ipo-10-rocket.mp4",
+        "fit": "pad"
+      },
+      "eyebrow": "SpaceX · Musk",
+      "headline": "48% of shares → 82% of votes",
+      "stat": {
+        "value": "82%",
+        "label": "of the votes, from 48% of the shares"
+      },
+      "receipt": "SpaceX 13G & IPO prospectus, 2026",
+      "voiceover": "Elon Musk owns forty-eight percent of SpaceX, and controls eighty-two percent of the votes.",
+      "duration": 6900
+    },
+    {
+      "type": "broll",
+      "broll": {
+        "file": "own-circuit.mp4",
+        "fit": "pad"
+      },
+      "eyebrow": "Nvidia · Huang",
+      "headline": "3.6% of the world's #2 company",
+      "stat": {
+        "value": "3.58%",
+        "label": "Jensen Huang's stake"
+      },
+      "receipt": "Nvidia 2026 proxy statement",
+      "voiceover": "And Jensen Huang leads Nvidia with just three point six percent.",
+      "duration": 5700
+    },
+    {
+      "type": "broll",
+      "broll": {
+        "file": "africa-15-scale.mp4",
+        "fit": "pad"
+      },
+      "eyebrow": "The lesson",
+      "headline": "Owning ≠ controlling",
+      "voiceover": "Owning is not the same as controlling. Full top ten on our channel.",
+      "duration": 6500
+    }
+  ],
+  "disclaimer": "Education, not financial advice.",
+  "endcard": {
+    "title": "Owning is not <em>controlling</em>",
+    "subtitle": "Full top 10 on the channel",
+    "handle": "@MzansiMoneyMatters",
+    "voiceover": "Follow Mzansi Money Matters.",
+    "duration": 2600
+  },
+  "youtube": {
+    "title": "Apple's founders own 0%? Who really owns the giants #shorts",
+    "privacy": "private",
+    "synthetic_media": true,
+    "category_id": "27",
+    "tags": [
+      "founder ownership",
+      "Zuckerberg voting power",
+      "Elon Musk SpaceX stake",
+      "Jensen Huang",
+      "Mzansi Money Matters"
+    ],
+    "description": "Apple's founders hold essentially no shares today (Apple 2026 proxy). Zuckerberg: ~13% of Meta's shares, 60.6% of votes (Meta DEF 14C, Oct 2026). Musk: 48.4% of SpaceX, 82.4% of votes (13G, June 2026; IPO prospectus). Huang: 3.58% of Nvidia (2026 proxy).\n\n#Shorts #Stocks #MzansiMoneyMatters\n\nEducation, not financial advice. Narration is AI-generated. Video clips generated with TAAFT and Google Flow (Veo)."
+  }
+}

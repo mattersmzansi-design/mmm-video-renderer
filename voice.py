@@ -243,6 +243,8 @@ def main():
             try:
                 mp3 = speak_any(text, cfg, VO / tag)
             except Exception as e:
+                if vcfg.get("no_backup"):
+                    sys.exit(f"TTS failed for {tag} and no_backup is set (one voice for the whole video): {e}")
                 backup = vcfg.get("backup") or BACKUPS[cfg["engine"]]
                 print(f"  {tag}: {cfg['engine']} voice {cfg.get('name')} failed ({e}); using backup {backup.get('name')}")
                 try:
