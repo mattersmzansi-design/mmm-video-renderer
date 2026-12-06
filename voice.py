@@ -148,7 +148,17 @@ def speak_any(text: str, cfg: dict, dst_base: Path) -> Path:
     """cfg: {"engine": "kokoro"|"edge", "name", "speed"/"rate", "lang", "pitch"}. Returns the audio file written."""
     if cfg.get("engine") == "gemini":
         out = dst_base.with_suffix(".g.wav")
-        speak_gemini(text, cfg, out)
+        # cache: a line already voiced (same text, voice, model, style) is reused, so the
+        # small free daily quota is only spent on new or changed lines
+        import hashlib
+        key = hashlib.sha1(json.dumps([text, cfg.get("name"), cfg.get("model"), cfg.get("style")]).encode()).hexdigest()[:16]
+        cached = Path("vo_cache") / f"{key}.wav"
+        if cached.exists() and cached.stat().st_size > 0:
+            shutil.copy(cached, out)
+        else:
+            speak_gemini(text, cfg, out)
+            cached.parent.mkdir(exist_ok=True)
+            shutil.copy(out, cached)
     elif cfg.get("engine") == "kokoro":
         out = dst_base.with_suffix(".k.wav")
         speak_kokoro(text, cfg.get("name", "bf_emma"), float(cfg.get("speed", 1.0)),
