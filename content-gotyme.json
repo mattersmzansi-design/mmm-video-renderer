@@ -204,7 +204,7 @@
     },
     {
       "type": "chart",
-      "eyebrow": "Not the only R0 account",
+      "eyebrow": "Not the only R0 account · source: bank fee comparisons, Nov 2026",
       "headline": "Monthly account fee (rand)",
       "chart": {
         "kind": "bar",
@@ -227,7 +227,6 @@
           "R7.50"
         ]
       },
-      "receipt": "Bank fee comparisons, Nov 2026",
       "voiceover": "GoTyme isn't the only account with no monthly fee. Bank Zero and African Bank MyWORLD also charge nothing a month, while Capitec charges about seven rand fifty. So compare what you actually do: cash, cards, saving, and sending money.",
       "duration": 16900
     },
