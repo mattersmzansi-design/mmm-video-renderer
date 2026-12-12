@@ -1,0 +1,122 @@
+{
+  "template": "template-countdown.html",
+  "brand": {
+    "name": "Mzansi Money Matters",
+    "logo": "logo.jpg"
+  },
+  "voice": {
+    "engine": "gemini",
+    "name": "Charon",
+    "lead_pad": 300,
+    "tail_pad": 450,
+    "no_backup": true,
+    "style": "Calm, confident, friendly documentary narrator. Measured pace, clear diction, like a trusted finance presenter speaking to young South Africans.",
+    "model": "gemini-3.8-flash-lite-tts"
+  },
+  "timing": {
+    "lead_in": 500
+  },
+  "countdown": {
+    "from": 5
+  },
+  "slug": "short-gotyme",
+  "size": [
+    1080,
+    1920
+  ],
+  "scenes": [
+    {
+      "type": "broll",
+      "broll": {
+        "file": "gt-phone.mp4",
+        "fit": "pad"
+      },
+      "eyebrow": "Have a TymeBank account?",
+      "headline": "TymeBank is now GoTyme",
+      "receipt": "ITWeb, Feb 2026 · IT-Online, Aug 2026",
+      "voiceover": "TymeBank is now GoTyme Bank, and the old app stopped working in September. Here's what changed for your money.",
+      "duration": 8900
+    },
+    {
+      "type": "broll",
+      "broll": {
+        "file": "gt-door.mp4",
+        "fit": "pad"
+      },
+      "eyebrow": "What stayed the same",
+      "headline": "Same account number, card & balance",
+      "stat": {
+        "value": "New app",
+        "label": "download GoTyme Bank · no smartphone: *120*543#"
+      },
+      "receipt": "GoTyme Bank newsroom, 2026",
+      "voiceover": "Your account number, card and balance stayed the same. You just need the new GoTyme app, or the USSD code.",
+      "duration": 9300
+    },
+    {
+      "type": "broll",
+      "broll": {
+        "file": "gt-jar.mp4",
+        "fit": "pad"
+      },
+      "eyebrow": "Saving",
+      "headline": "6%, or up to 10% with conditions",
+      "stat": {
+        "value": "10%",
+        "label": "needs 10 days' notice & no withdrawals"
+      },
+      "receipt": "gotyme.co.za GoalSave, 2026",
+      "voiceover": "GoalSave pays six percent, or up to ten percent if you give ten days' notice and don't withdraw.",
+      "duration": 8500
+    },
+    {
+      "type": "broll",
+      "broll": {
+        "file": "gt-atm.mp4",
+        "fit": "pad"
+      },
+      "eyebrow": "Trade-off",
+      "headline": "Cash costs R10 a withdrawal",
+      "stat": {
+        "value": "R10",
+        "label": "ATM withdrawal under R1,000 · no own ATMs"
+      },
+      "receipt": "BusinessTech fee comparison, 2026",
+      "voiceover": "No monthly fee, but no ATMs of its own: cash withdrawals cost ten rand.",
+      "duration": 6900
+    },
+    {
+      "type": "broll",
+      "broll": {
+        "file": "bottom-d-checklist.mp4",
+        "fit": "pad"
+      },
+      "eyebrow": "Not sponsored · education only",
+      "headline": "10 things to know: full video on the channel",
+      "voiceover": "Ten things to know before you open an account: full video on our channel.",
+      "duration": 6900
+    }
+  ],
+  "disclaimer": "Education, not financial advice · Not sponsored · Dec 2026",
+  "endcard": {
+    "title": "Match the bank to <em>your</em> habits",
+    "subtitle": "Full video on the channel",
+    "handle": "@MzansiMoneyMatters",
+    "voiceover": "Follow Mzansi Money Matters.",
+    "duration": 2600
+  },
+  "youtube": {
+    "title": "TymeBank is now GoTyme: what changed for your money #shorts",
+    "privacy": "private",
+    "synthetic_media": true,
+    "category_id": "27",
+    "tags": [
+      "GoTyme Bank",
+      "TymeBank",
+      "TymeBank app",
+      "GoalSave",
+      "Mzansi Money Matters"
+    ],
+    "description": "TymeBank is now GoTyme Bank (ITWeb, Feb 2026); the old TymeBank app was retired on 6 Sep 2026 (IT-Online); account numbers, cards and balances are unchanged; USSD *120*543#. GoalSave: 6%, up to 10% with 10 days' notice and no withdrawals, cap R250,000 (gotyme.co.za). ATM withdrawals under R1,000: R10 (BusinessTech, 2026).\n\nNot sponsored – no payment from the bank. Education, not financial advice. Fees as at 12 Dec 2026.\n\n#Shorts #GoTyme #TymeBank #MzansiMoneyMatters\n\nNarration is AI-generated. Video clips generated with TAAFT."
+  }
+}
