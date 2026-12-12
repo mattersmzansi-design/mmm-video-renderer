@@ -14,13 +14,13 @@ S = [
   "body": "Not sponsored · no payment from the bank · education, not financial advice",
   "voiceover": "TymeBank is now called GoTyme Bank. Same bank, new name. If you're thinking of opening an account, here are ten things to know first: the good, and the trade-offs. This video is not sponsored, and it's education, not financial advice."},
  {"type": "broll", "rank": 10, "broll": clip("gt-door.mp4"), "eyebrow": "#10 · The name change", "headline": "Same bank, same accounts, new app",
-  "stat": {"value": "6 Sep 2026", "label": "the old TymeBank app was switched off · USSD *120*543# still works"},
+  "stat": {"value": "6 Sep 2026", "label": "old app switched off · USSD *120*543# still works"},
   "receipt": "GoTyme Bank newsroom; IT-Online, Aug 2026",
   "voiceover": "Number ten: the name change. Early this year TymeBank became GoTyme Bank. Your account number, card and balance stayed the same. But the old TymeBank app was switched off in September, so you now need the new GoTyme app. No smartphone? You can still dial star one two zero, five four three, hash."},
  {"type": "broll", "rank": 9, "broll": clip("crypto-12-dawn-city.mp4"), "eyebrow": "#9 · Who's behind it", "headline": "About 12 million customers",
-  "stat": {"value": "~12m", "label": "customers reported, May 2026 · Capitec ~25m for scale · profitable since Dec 2023"},
+  "stat": {"value": "~12m", "label": "customers reported (May 2026) · Capitec ~25m · first monthly profit Dec 2023"},
   "receipt": "Daily Investor, 2026; ITWeb, Feb 2026",
-  "voiceover": "Number nine: who's behind it. GoTyme's main owner is African Rainbow Capital, Patrice Motsepe's investment group. It reports about twelve million customers, compared with roughly twenty-five million at Capitec. And it says it has been profitable since December twenty twenty-three."},
+  "voiceover": "Number nine: who's behind it. GoTyme's main owner is African Rainbow Capital, Patrice Motsepe's investment group. It reports about twelve million customers, compared with roughly twenty-five million at Capitec. And it reported its first profitable month in December twenty twenty-three."},
  {"type": "broll", "rank": 8, "broll": clip("crypto-05-vault-door.mp4"), "eyebrow": "#8 · If a bank fails", "headline": "Deposits insured up to R100,000",
   "stat": {"value": "R100k", "label": "per person, per bank · applies at EVERY registered bank, not just GoTyme"},
   "receipt": "SARB · Corporation for Deposit Insurance (CODI)",
@@ -32,7 +32,7 @@ S = [
  {"type": "broll", "rank": 6, "broll": clip("gt-plane.mp4"), "eyebrow": "#6 · Spending overseas & online", "headline": "No fee on international card payments",
   "stat": {"value": "R0", "label": "bank fee on overseas swipes & subscriptions · the exchange-rate margin isn't stated"},
   "receipt": "GoTyme Bank newsroom, May 2026",
-  "voiceover": "Number six: spending in other currencies. GoTyme doesn't charge a fee when you pay overseas or for subscriptions like streaming in dollars. Just note that it doesn't publish the margin built into its exchange rate."},
+  "voiceover": "Number six: spending in other currencies. GoTyme doesn't charge a fee when you pay overseas or for subscriptions like streaming in dollars. Just note that it doesn't publish the extra built into its exchange rate."},
  {"type": "broll", "rank": 5, "broll": clip("gt-transfer.mp4"), "eyebrow": "#5 · Sending money instantly", "headline": "Free up to R5,000",
   "stat": {"value": "R0", "label": "instant payments up to R5,000 · flat R7 above that"},
   "receipt": "GoTyme Bank app listing, 2026",
@@ -41,26 +41,26 @@ S = [
   "stat": {"value": "R10", "label": "per ATM withdrawal under R1,000"},
   "receipt": "BusinessTech bank-fee comparison, 2026",
   "voiceover": "Number four, and this is a trade-off: cash. GoTyme has no branches and no ATMs of its own. Withdrawing under one thousand rand at an ATM costs ten rand each time. If you draw cash often, that adds up."},
- {"type": "broll", "rank": 3, "broll": clip("btc-4-hourglass.mp4"), "eyebrow": "#3 · Trade-off: app-only", "headline": "Help happens in the app",
-  "stat": {"value": "#1", "label": "complaint category on Hellopeter: account access, incl. holds & reviews"},
+ {"type": "broll", "rank": 3, "broll": clip("btc-4-hourglass.mp4"), "eyebrow": "#3 · Trade-off: app-only", "headline": "Banking is app-only",
+  "stat": {"value": "#1", "label": "Hellopeter complaint category: account access & holds"},
   "receipt": "Hellopeter, Dec 2026 (customer-submitted reviews)",
-  "voiceover": "Number three, another trade-off: it's app-only. Internet banking has closed, and support happens in the app. On the review site Hellopeter, the most common complaints are about account access, including accounts put on hold for review. These are customer reports, but it's worth knowing."},
+  "voiceover": "Number three, another trade-off: it's app-only. Internet banking has closed, so everything happens in the app. On the review site Hellopeter, the most common complaints are about account access, including accounts put on hold for review. These are customer reports, but it's worth knowing."},
  {"type": "broll", "rank": 2, "broll": clip("gt-jar.mp4"), "eyebrow": "#2 · Saving: GoalSave", "headline": "6%, or up to 10% with conditions",
-  "stat": {"value": "6% → 10%", "label": "10% needs 10 days' notice & no withdrawals · max R250,000"},
+  "stat": {"value": "6% → 10%", "label": "10% needs 10 days' notice & no withdrawals · max R250,000 · rates can change"},
   "receipt": "gotyme.co.za GoalSave page, 2026",
-  "voiceover": "Number two: saving. GoalSave pays six percent on any amount. You can earn up to ten percent, but only if you give ten days' notice before taking money out, and you haven't withdrawn from that goal before. The total you can keep in GoalSave is two hundred and fifty thousand rand."},
+  "voiceover": "Number two: saving. GoalSave pays six percent on any amount. You can earn up to ten percent, but only if you tell the bank ten days before you take money out, and you haven't withdrawn from that goal before. The total you can keep in GoalSave is two hundred and fifty thousand rand."},
  {"type": "broll", "rank": 1, "broll": clip("ipo-04-card.mp4"), "eyebrow": "#1 · No monthly fee", "headline": "R0 a month. Here's the real test",
-  "stat": {"value": "R0", "label": "monthly account fee · cheapest if you mostly swipe & pay digitally"},
+  "stat": {"value": "R0", "label": "monthly account fee · low cost if you mostly swipe & pay digitally"},
   "receipt": "GoTyme Bank fees page, 2026",
   "voiceover": "And number one: there's no monthly account fee. Here's the real test. If you mostly swipe your card and pay digitally, GoTyme can cost you almost nothing. If you live on cash, those ATM fees can cancel out the saving."},
  {"type": "chart", "eyebrow": "Not the only R0 account", "headline": "Monthly account fee (rand)",
   "chart": {"kind": "bar", "labels": ["GoTyme", "Bank Zero", "African Bank MyWORLD", "Capitec"],
             "values": [0, 0, 0, 7.5], "display": ["R0", "R0", "R0", "R7.50"]},
-  "receipt": "Banks' own fee pages, as compiled Nov 2026",
+  "receipt": "Bank fee comparisons, Nov 2026",
   "voiceover": "GoTyme isn't the only account with no monthly fee. Bank Zero and African Bank MyWORLD also charge nothing a month, while Capitec charges about seven rand fifty. So compare what you actually do: cash, cards, saving, and sending money."},
  {"type": "broll", "broll": clip("bottom-d-checklist.mp4"), "eyebrow": "Before you switch", "headline": "Match the bank to how you use money",
   "body": "Education, not financial advice. Not sponsored. " + AS_AT,
-  "voiceover": "The bottom line: GoTyme is cheap for people who bank mostly on their phone, with strong savings rates if you can meet the conditions. Cash users and people who want branch help should weigh the trade-offs. Education, not financial advice."},
+  "voiceover": "The bottom line: GoTyme is cheap for people who bank mostly on their phone, with savings rates of six percent, or up to ten percent if you meet the conditions. Cash users and people who want branch help should weigh the trade-offs. Education, not financial advice."},
 ]
 for s in S: s["duration"] = est(s["voiceover"])
 
@@ -74,7 +74,7 @@ SOURCES = """Sources (checked 12 Dec 2026)
 - ATM withdrawals: BusinessTech (2026) "What banks in South Africa charge to let you access your own money" – R10 under R1,000; no own ATM network.
 - Complaints: Hellopeter GoTyme Bank page (Dec 2026) – most common complaint category "Account access & management" (customer-submitted reviews; not verified incident rates).
 - GoalSave: gotyme.co.za GoalSave page and "How can I earn 10% interest with GoalSave?" (Apr 2026) – 6% base; up to 10% with 10 days' notice and no transfers out; cap R250,000.
-- Monthly fees comparison: banks' own fee pages as compiled 21 Nov 2026 (GoTyme R0, Capitec R7.50); Bank Zero and African Bank MyWORLD R0.
+- Monthly fees comparison: independent fee comparison re-checked 21 Nov 2026 and Moneywise digital-bank comparison 2026 (GoTyme R0, Capitec R7.50); Bank Zero and African Bank MyWORLD R0.
 Fees and rates change – check the bank's current pricing guide before deciding."""
 
 base = {"template": "template-countdown.html", "brand": {"name": "Mzansi Money Matters", "logo": "logo.jpg"},
@@ -98,10 +98,10 @@ Q = [
   "voiceover": "Your account number, card and balance stayed the same. You just need the new GoTyme app, or the USSD code."},
  {"type": "broll", "broll": clip("gt-jar.mp4", P), "eyebrow": "Saving", "headline": "6%, or up to 10% with conditions",
   "stat": {"value": "10%", "label": "needs 10 days' notice & no withdrawals"}, "receipt": "gotyme.co.za GoalSave, 2026",
-  "voiceover": "GoalSave pays six percent, or up to ten percent if you give ten days' notice and don't withdraw."},
+  "voiceover": "GoalSave pays six percent, or up to ten percent if you tell the bank ten days before withdrawing and don't dip in."},
  {"type": "broll", "broll": clip("gt-atm.mp4", P), "eyebrow": "Trade-off", "headline": "Cash costs R10 a withdrawal",
   "stat": {"value": "R10", "label": "ATM withdrawal under R1,000 · no own ATMs"}, "receipt": "BusinessTech fee comparison, 2026",
-  "voiceover": "No monthly fee, but no ATMs of its own: cash withdrawals cost ten rand."},
+  "voiceover": "No monthly fee, but no ATMs of its own: ATM withdrawals under one thousand rand cost ten rand each."},
  {"type": "broll", "broll": clip("bottom-d-checklist.mp4", P), "eyebrow": "Not sponsored · education only", "headline": "10 things to know: full video on the channel",
   "voiceover": "Ten things to know before you open an account: full video on our channel."},
 ]

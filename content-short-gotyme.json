@@ -66,8 +66,8 @@
         "label": "needs 10 days' notice & no withdrawals"
       },
       "receipt": "gotyme.co.za GoalSave, 2026",
-      "voiceover": "GoalSave pays six percent, or up to ten percent if you give ten days' notice and don't withdraw.",
-      "duration": 8500
+      "voiceover": "GoalSave pays six percent, or up to ten percent if you tell the bank ten days before withdrawing and don't dip in.",
+      "duration": 10100
     },
     {
       "type": "broll",
@@ -82,8 +82,8 @@
         "label": "ATM withdrawal under R1,000 · no own ATMs"
       },
       "receipt": "BusinessTech fee comparison, 2026",
-      "voiceover": "No monthly fee, but no ATMs of its own: cash withdrawals cost ten rand.",
-      "duration": 6900
+      "voiceover": "No monthly fee, but no ATMs of its own: ATM withdrawals under one thousand rand cost ten rand each.",
+      "duration": 8900
     },
     {
       "type": "broll",
