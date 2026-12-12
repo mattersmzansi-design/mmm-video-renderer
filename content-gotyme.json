@@ -23,7 +23,7 @@
     {
       "type": "broll",
       "broll": {
-        "file": "gt-phone.mp4",
+        "file": "ipo-06-telecom-towers.mp4",
         "fit": "cover"
       },
       "eyebrow": "TymeBank is now GoTyme Bank",
@@ -36,7 +36,7 @@
       "type": "broll",
       "rank": 10,
       "broll": {
-        "file": "gt-door.mp4",
+        "file": "ipo-05-flip-phones.mp4",
         "fit": "cover"
       },
       "eyebrow": "#10 · The name change",
@@ -87,7 +87,7 @@
       "type": "broll",
       "rank": 7,
       "broll": {
-        "file": "gt-campus.mp4",
+        "file": "africa-13-school-clinic.mp4",
         "fit": "cover"
       },
       "eyebrow": "#7 · Opening an account",
@@ -104,7 +104,7 @@
       "type": "broll",
       "rank": 6,
       "broll": {
-        "file": "gt-plane.mp4",
+        "file": "africa-01-earth.mp4",
         "fit": "cover"
       },
       "eyebrow": "#6 · Spending overseas & online",
@@ -121,7 +121,7 @@
       "type": "broll",
       "rank": 5,
       "broll": {
-        "file": "gt-transfer.mp4",
+        "file": "own-network.mp4",
         "fit": "cover"
       },
       "eyebrow": "#5 · Sending money instantly",
@@ -138,7 +138,7 @@
       "type": "broll",
       "rank": 4,
       "broll": {
-        "file": "gt-atm.mp4",
+        "file": "bottom-c-gauge.mp4",
         "fit": "cover"
       },
       "eyebrow": "#4 · Trade-off: cash costs money",
@@ -172,7 +172,7 @@
       "type": "broll",
       "rank": 2,
       "broll": {
-        "file": "gt-jar.mp4",
+        "file": "crypto-09-coin-dominoes.mp4",
         "fit": "cover"
       },
       "eyebrow": "#2 · Saving: GoalSave",

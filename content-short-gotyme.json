@@ -28,8 +28,8 @@
     {
       "type": "broll",
       "broll": {
-        "file": "gt-phone.mp4",
-        "fit": "pad"
+        "file": "africa-07-joburg.mp4",
+        "fit": "cover"
       },
       "eyebrow": "Have a TymeBank account?",
       "headline": "TymeBank is now GoTyme",
@@ -40,7 +40,7 @@
     {
       "type": "broll",
       "broll": {
-        "file": "gt-door.mp4",
+        "file": "ipo-05-flip-phones.mp4",
         "fit": "pad"
       },
       "eyebrow": "What stayed the same",
@@ -56,7 +56,7 @@
     {
       "type": "broll",
       "broll": {
-        "file": "gt-jar.mp4",
+        "file": "crypto-09-coin-dominoes.mp4",
         "fit": "pad"
       },
       "eyebrow": "Saving",
@@ -72,7 +72,7 @@
     {
       "type": "broll",
       "broll": {
-        "file": "gt-atm.mp4",
+        "file": "bottom-c-gauge.mp4",
         "fit": "pad"
       },
       "eyebrow": "Trade-off",
